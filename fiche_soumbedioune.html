@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soumbédioune – Dakar Découverte</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-amber-50 text-zinc-800 font-sans">
+
+  <header class="flex justify-between items-center px-6 py-4 bg-teal-700">
+    <p class="text-white text-xl font-bold">Dakar Découverte</p>
+    <nav class="flex gap-4">
+      <a href="./index.html" class="text-white hover:text-yellow-300 focus:text-yellow-300">Accueil</a>
+      <a href="./liste.html" class="text-white underline">Les lieux</a>
+      <a href="./proposer.html" class="text-white hover:text-yellow-300 focus:text-yellow-300">Proposer</a>
+    </nav>
+  </header>
+
+  <!-- Grande image avec titre par-dessus -->
+  <section class="relative">
+    <img src="./soumbedioune.jpg" alt="Soumbédioune" class="w-full h-96 object-cover">
+    <div class="absolute inset-0 bg-linear-to-t from-black/70 to-transparent"></div>
+
+    <a href="./liste.html" aria-label="Fermer la fiche"
+       class="absolute top-4 right-4 flex justify-center items-center w-10 h-10 rounded-full bg-white text-teal-700 font-bold hover:bg-yellow-300 focus:bg-yellow-300">✕</a>
+
+    <div class="absolute bottom-0 left-0 p-8">
+      <p class="inline-block bg-orange-600 text-white text-sm font-medium py-1 px-4 rounded-lg mb-3">Restauration</p>
+      <h1 class="text-4xl font-bold text-white mb-1">Soumbédioune</h1>
+      <p class="text-white">📍 Corniche Ouest, Médina</p>
+    </div>
+  </section>
+
+  <!-- Contenu : 2 colonnes à partir de md -->
+  <main class="max-w-5xl mx-auto px-6 py-10 flex flex-col md:flex-row gap-8">
+
+    <!-- Colonne gauche -->
+    <section class="w-full md:w-2/3 bg-white border border-zinc-300 rounded-xl p-8">
+      <h2 class="text-2xl font-bold text-teal-700 mb-3">Description</h2>
+      <p class="text-zinc-600 mb-8">
+        Soumbédioune est un village de pêcheurs et d'artisans au bord de la mer. On y trouve des sculptures, du cuir et des bijoux, ainsi que du poisson grillé frais préparé juste à côté des pirogues.
+      </p>
+
+      <h2 class="text-2xl font-bold text-teal-700 mb-3">À voir</h2>
+      <ul class="text-zinc-600">
+        <li class="mb-2">✅ Les pirogues des pêcheurs</li>
+        <li class="mb-2">✅ Les sculptures, le cuir et les bijoux</li>
+        <li>✅ Le poisson grillé frais</li>
+      </ul>
+    </section>
+
+    <!-- Colonne droite : infos pratiques -->
+    <aside class="w-full md:w-1/3 bg-white border border-zinc-300 rounded-xl p-8 h-fit">
+      <h2 class="text-xl font-bold text-teal-700 mb-4">Infos pratiques</h2>
+
+      <p class="font-medium mb-1">📍 Adresse</p>
+      <p class="text-zinc-600 mb-4">Corniche Ouest, Médina, Dakar.</p>
+
+      <p class="font-medium mb-1">🕒 Horaires</p>
+      <p class="text-zinc-600 mb-6">Ouvert en journée. Déjeuner et début de soirée pour le poisson grillé (indicatif).</p>
+
+      <a href="./liste.html" class="block text-center bg-teal-700 text-white font-medium py-3 px-6 rounded-lg hover:bg-teal-800 focus:bg-teal-800">← Retour à la liste</a>
+    </aside>
+
+  </main>
+
+  <footer class="bg-zinc-800 text-center text-sm text-zinc-300 py-4">
+    <p>Copyright © 2026</p>
+  </footer>
+
+</body>
+</html>
