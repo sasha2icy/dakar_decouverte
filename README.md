@@ -23,3 +23,17 @@ dans la région de Dakar. Réalisée avec HTML et Tailwind CSS.
 ## Liste des lieux
 
 ![Liste des lieux](image-2.png)
+
+## fiche détaillée d'un lieu
+
+![ile de gorée](image.png)
+
+![lac rose](image-3.png)
+
+![monument de la renaissance](image-4.png)
+
+![plage de ngor](image-5.png)
+
+![soumbédioune](image-6.png)
+
+![reserve de bandia](image-7.png)
